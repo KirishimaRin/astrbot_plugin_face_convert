@@ -61,6 +61,7 @@ face id 取自 [QFace](https://github.com/koishijs/QFace) 的 QQNT 官方表情�
 | /抓狂 | 18 | /点赞（/赞） | 76 |
 | /骷髅 | 37 | /捂脸 | 264 |
 | /微笑 | 14 | /冷汗 | 96 |
+| /笑哭 | 182 |  |  |
 
 增删表情改 `main.py` 里的 `FACE_MAP` 即可（新表情的 id 在 QFace 索引 `_index.v2.json` 里查 `describe` 字段）。
 

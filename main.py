@@ -24,6 +24,7 @@ FACE_MAP = {
     "微笑": 14,
     "捂脸": 264,
     "冷汗": 96,
+    "笑哭": 182,
 }
 # 长词在前，避免 "点赞" 被 "赞" 抢先匹配出残字
 TOKEN_RE = re.compile(
@@ -36,7 +37,7 @@ DEFAULT_FACE_PERCENT = 25
     "astrbot_plugin_face_convert",
     "RINCyaro",
     "合并单行回复，按后台设置的概率保留最多一个 QQ 表情",
-    "1.2.0",
+    "1.2.1",
 )
 class FaceConvertPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
